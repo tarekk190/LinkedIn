@@ -1,0 +1,191 @@
+:root {
+      --li-blue: #0A66C2;
+      --li-blue-dark: #004182;
+      --li-blue-light: #EAF4FF;
+      --li-bg: #F3F2EF;
+      --li-border: rgba(0,0,0,0.12);
+      --li-text: #191919;
+      --li-muted: #666666;
+    }
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: var(--li-bg);
+      color: var(--li-text);
+    }
+
+    .li-search-input {
+      background: #EEF3F8;
+      border: none;
+      font-size: 13px;
+    }
+
+    .li-search-input:focus {
+      background: #EEF3F8;
+      box-shadow: none;
+      border: none;
+    }
+
+    .nav-link-btn {
+      border: none;
+      background: transparent;
+      color: var(--li-muted);
+      font-size: 11px;
+      transition: 0.2s;
+      min-width: 72px;
+    }
+
+    .nav-link-btn:hover,
+    .nav-link-btn.active {
+      color: var(--li-text);
+    }
+
+    .nav-link-btn.active {
+      border-bottom: 2px solid var(--li-text);
+    }
+
+    .nav-avatar,
+    .av-circle {
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      flex-shrink: 0;
+      background: var(--li-blue-light);
+      color: var(--li-blue);
+    }
+
+    .nav-avatar {
+      width: 30px;
+      height: 30px;
+      font-size: 11px;
+      border: 1px solid var(--li-border);
+    }
+
+    .profile-banner {
+      height: 58px;
+      background: linear-gradient(135deg, var(--li-blue), var(--li-blue-dark));
+    }
+
+    .profile-avatar-wrap {
+      margin-top: -28px;
+    }
+
+    .profile-avatar {
+      width: 58px;
+      height: 58px;
+      font-size: 20px;
+      border: 3px solid white;
+      margin: auto;
+    }
+
+    .profile-stat:hover,
+    .hover-light:hover {
+      background-color: #f8f9fa;
+    }
+
+    .create-btn {
+      border-radius: 50rem;
+      text-align: right;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .action-btn,
+    .react-btn {
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .post-body {
+      white-space: pre-line;
+      line-height: 1.8;
+      font-size: 13px;
+    }
+
+    .post-tag {
+      display: inline-block;
+      background: var(--li-blue-light);
+      color: var(--li-blue);
+      font-size: 11px;
+      padding: 3px 10px;
+      border-radius: 50rem;
+      margin-top: 6px;
+    }
+
+    .react-btn.liked {
+      color: var(--li-blue);
+    }
+
+    .news-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #000;
+      margin-top: 7px;
+      flex-shrink: 0;
+    }
+
+    .empty-feed {
+      text-align: center;
+      padding: 40px 20px;
+      color: var(--li-muted);
+      font-size: 14px;
+    }
+
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,.5);
+      z-index: 2000;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .modal-overlay.open {
+      display: flex;
+    }
+
+    .modal-box {
+      width: 100%;
+      max-width: 560px;
+      background: white;
+      border-radius: 14px;
+      position: relative;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      width: 34px;
+      height: 34px;
+      border: none;
+      background: transparent;
+      border-radius: 50%;
+      font-size: 22px;
+      color: var(--li-muted);
+    }
+
+    .modal-close:hover {
+      background: #f3f2ef;
+    }
+
+    .modal-ta {
+      width: 100%;
+      min-height: 130px;
+      border: none;
+      outline: none;
+      resize: none;
+      font-size: 15px;
+      line-height: 1.8;
+    }
+
+    @media (max-width: 767.98px) {
+      .nav-link-btn span {
+        display: none;
+      }
+    }
